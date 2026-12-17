@@ -16,21 +16,19 @@ export function AboutHero() {
           <h1 className={styles.heading}>Hi, I&rsquo;m Mrinal!</h1>
 
           <p className={styles.body}>
-            I am a visual designer and strategist based in New York City.
+            I am a New York-based brand designer and strategist with experience
+            across mission-driven organizations, B2B, D2C and retail.
           </p>
           <p className={styles.body}>
-            I build brand identities, campaigns, and the print and digital
-            work around them.
+            Working end-to-end, from research and strategy to brand systems,
+            campaigns and communications, I help organizations work out what
+            they stand for and how to show it. I am drawn to design that
+            genuinely changes how people think, act, and experience the world.
           </p>
           <p className={styles.body}>
-            I am drawn to design that genuinely changes how people think, act,
-            and experience the world. Most recently, I have been leading brand
-            and visual design for a system-wide reform effort at the United
-            Nations Executive Office of the Secretary-General, making complex
-            institutional work feel clearer.
-          </p>
-          <p className={styles.body}>
-            I believe design builds trust in work that matters.
+            Most recently, I led brand and visual design for a system-wide
+            reform effort at the United Nations Executive Office of the
+            Secretary-General, making complex institutional work feel clearer.
           </p>
         </div>
       </div>
