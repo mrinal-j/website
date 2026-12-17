@@ -52,6 +52,10 @@ export function Hero() {
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
+  // The scroll hint has done its job once someone scrolls, so it fades four
+  // times faster than the background and is gone by a fifth of a screen.
+  const hintOpacity = Math.max(0, 1 - darkOpacity * 4)
+
   return (
     <div id="home" className={styles.container} ref={containerRef}>
       <div className={styles.sticky} style={fadeStyle}>
@@ -77,8 +81,10 @@ export function Hero() {
           </div>
         </div>
 
-        <div className={styles.scrollArrow} style={{ opacity: done ? 1 - darkOpacity : 0 }}>
+        <div className={styles.scrollArrow} style={{ opacity: done ? hintOpacity : 0 }}>
+          <span className={styles.scrollLabel}>Scroll</span>
           <svg
+            aria-hidden="true"
             width="18"
             height="11"
             viewBox="0 0 22 14"

@@ -224,6 +224,13 @@ The type is General Sans, 13px, weight 600, uppercase, `0.14em` letter spacing,
 in a muted grey. Long titles wrap onto two or three lines inside the column,
 which is expected and fine.
 
+**The landing page scroll hint** is the word "Scroll" above its arrow. It keeps
+the 13px size, capitals and `0.14em` spacing, but is set in Manrope regular
+(400) to match the greeting above it. General Sans is only loaded in 600 and
+700, so it cannot do a regular weight. The word and arrow share one colour,
+black at 70%, because the muted grey is too faint on the orange gradient.
+Both fade as soon as scrolling starts and are gone by a fifth of a screen.
+
 ---
 
 ## Phone layout

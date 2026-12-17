@@ -106,9 +106,26 @@
   left: 50%;
   bottom: max(32px, env(safe-area-inset-bottom, 0px) + 24px);
   z-index: 3;
-  color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  /* Dark enough for the small word to read on the orange */
+  color: rgba(0, 0, 0, 0.7);
   animation: heroArrowBounce 2s ease-in-out infinite;
   transition: opacity 0.3s ease;
+}
+
+/* Manrope, to match the greeting. General Sans has no regular weight here. */
+.scrollLabel {
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0.14em;
+  /* Balances the space after the last letter, so the word centres */
+  margin-right: -0.14em;
+  text-transform: uppercase;
 }
 
 @media (max-width: 767px) {
