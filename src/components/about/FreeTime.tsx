@@ -344,7 +344,7 @@ export function FreeTime() {
                 if (block.kind === 'caption') {
                   return (
                     <p key={bi} className={styles.vsco} style={style}>
-                      the photos that did not make it are on{' '}
+                      The photos that didn&rsquo;t make the cut live on{' '}
                       <a
                         href="https://vsco.co/mrinaljadhav/gallery"
                         target="_blank"
