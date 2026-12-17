@@ -80,23 +80,25 @@ export function Hero() {
             </p>
           </div>
         </div>
+      </div>
 
-        <div className={styles.scrollArrow} style={{ opacity: done ? hintOpacity : 0 }}>
-          <span className={styles.scrollLabel}>Scroll</span>
-          <svg
-            aria-hidden="true"
-            width="18"
-            height="11"
-            viewBox="0 0 22 14"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          >
-            <path d="M2 2l9 10 9-10" />
-          </svg>
-        </div>
+      {/* Outside the pinned screen, so it scrolls up with the page and the next
+          section never slides over it. */}
+      <div className={styles.scrollArrow} style={{ opacity: done ? hintOpacity : 0 }}>
+        <span className={styles.scrollLabel}>Scroll</span>
+        <svg
+          aria-hidden="true"
+          width="18"
+          height="11"
+          viewBox="0 0 22 14"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        >
+          <path d="M2 2l9 10 9-10" />
+        </svg>
       </div>
     </div>
   )

@@ -1,7 +1,9 @@
 .container {
+  /* The extra height the next section overlaps by */
+  --hero-overlap: 48px;
   position: relative;
   width: 100%;
-  height: calc(100vh + 48px);
+  height: calc(100vh + var(--hero-overlap));
 }
 
 .sticky {
@@ -104,7 +106,7 @@
      survives the animation. On mobile, sit above the browser's bottom bar /
      the phone's home indicator so it isn't hidden. */
   left: 50%;
-  bottom: max(32px, env(safe-area-inset-bottom, 0px) + 24px);
+  bottom: calc(var(--hero-overlap) + max(32px, env(safe-area-inset-bottom, 0px) + 24px));
   z-index: 3;
   display: flex;
   flex-direction: column;
@@ -130,7 +132,7 @@
 
 @media (max-width: 767px) {
   .scrollArrow {
-    bottom: max(72px, env(safe-area-inset-bottom, 0px) + 56px);
+    bottom: calc(var(--hero-overlap) + max(72px, env(safe-area-inset-bottom, 0px) + 56px));
   }
 }
 
