@@ -21,9 +21,10 @@ export function AboutHero() {
           </p>
           <p className={styles.body}>
             Working end-to-end, from research and strategy to brand systems,
-            campaigns and communications, I help organizations work out what
-            they stand for and how to show it. I am drawn to design that
-            genuinely changes how people think, act, and experience the world.
+            campaigns and communications, I help organizations determine what
+            they stand for and how to communicate that effectively. I am drawn
+            to design that genuinely changes how people think, act, and
+            experience the world.
           </p>
           <p className={styles.body}>
             Most recently, I led brand and visual design for a system-wide
