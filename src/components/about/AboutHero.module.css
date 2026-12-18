@@ -43,6 +43,9 @@
   font-size: 15px;
   line-height: 1.75;
   color: var(--text-secondary);
+  /* No single word left alone on a paragraph's last line. Each paragraph
+     also joins its last two words with &nbsp; for browsers without this. */
+  text-wrap: pretty;
 }
 
 .body + .body {

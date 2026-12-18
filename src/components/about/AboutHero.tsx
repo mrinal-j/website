@@ -17,19 +17,19 @@ export function AboutHero() {
 
           <p className={styles.body}>
             I am a New York-based brand designer and strategist with experience
-            across mission-driven organizations, B2B, D2C and retail.
+            across mission-driven organizations, B2B, D2C and&nbsp;retail.
           </p>
           <p className={styles.body}>
             Working end-to-end, from research and strategy to brand systems,
             campaigns and communications, I help organizations determine what
             they stand for and how to communicate that effectively. I am drawn
             to design that genuinely changes how people think, act, and
-            experience the world.
+            experience the&nbsp;world.
           </p>
           <p className={styles.body}>
             Most recently, I led brand and visual design for a system-wide
             reform effort at the United Nations Executive Office of the
-            Secretary-General, making complex institutional work feel clearer.
+            Secretary-General, making complex institutional work feel&nbsp;clearer.
           </p>
         </div>
       </div>
