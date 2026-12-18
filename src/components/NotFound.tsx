@@ -133,8 +133,8 @@ export function NotFound() {
           <p className={styles.label}>Error 404</p>
           <h1 className={styles.title}>This page does not exist.</h1>
           <div className={styles.buttons}>
-            <Link to="/" className={`${styles.button} ${styles.primary}`}>
-              Back home
+            <Link to="/" hash="featured-works" className={`${styles.button} ${styles.primary}`}>
+              My work
             </Link>
             <button type="button" className={`${styles.button} ${styles.secondary}`} onClick={spin}>
               Spin again
