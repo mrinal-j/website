@@ -18,6 +18,10 @@ export default defineConfig(({ command }) => ({
         autoSubfolderIndex: true,
         filter: (page) => !page.path.endsWith('.pdf'),
       },
+      // Cloudflare Pages serves a top level 404.html for any address that
+      // has no page, with a real 404 status. This renders the site's
+      // not-found screen (src/components/NotFound.tsx) into that file.
+      pages: [{ path: '/404', prerender: { enabled: true, outputPath: '/404.html' } }],
     }),
   ],
   server: {

@@ -1,0 +1,171 @@
+/* Page not found. See NotFound.tsx. */
+
+.page {
+  /* One reel window. Every cell matches it, so the spin math stays in percentages. */
+  --cell-w: 190px;
+  --cell-h: 250px;
+
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 120px 24px 64px;
+  text-align: center;
+}
+
+/* ---------- Reels ---------- */
+
+.machine {
+  display: flex;
+  gap: 16px;
+}
+
+.reel {
+  position: relative;
+  width: var(--cell-w);
+  height: var(--cell-h);
+  overflow: hidden;
+  border-radius: var(--radius-card);
+  background: var(--bg-secondary);
+}
+
+/* Soft fade at the top and bottom edge of each window, like a real reel. */
+.reel::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    rgba(255, 255, 255, 0.55),
+    transparent 22%,
+    transparent 78%,
+    rgba(255, 255, 255, 0.55)
+  );
+}
+
+.strip {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  will-change: transform;
+}
+
+.cell,
+.digitCell {
+  width: var(--cell-w);
+  height: var(--cell-h);
+}
+
+.cell img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  user-select: none;
+}
+
+/* The number is cut out of a photo: the photo shows only through the letter shape. */
+.digitCell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-primary);
+}
+
+.digitCell span {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: calc(var(--cell-h) * 1.08);
+  line-height: 1;
+  letter-spacing: -0.05em;
+  background-size: cover;
+  background-position: center;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ---------- Message ---------- */
+
+.message {
+  max-width: 520px;
+}
+
+.label {
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
+.title {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: clamp(32px, 4vw, 52px);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  margin-bottom: 28px;
+  /* Even line lengths, so no single word is left alone on the last line. */
+  text-wrap: balance;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.button {
+  display: inline-block;
+  /* Same type as the site's other pill buttons (e.g. the Kaaro Instagram pill). */
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 1rem;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  border: 0;
+  border-radius: 999px;
+  padding: 12px 22px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, opacity 0.2s ease;
+}
+
+.button:focus-visible {
+  outline: 3px solid var(--color-orange);
+  outline-offset: 2px;
+}
+
+.primary {
+  background: var(--text-primary);
+  color: var(--bg-primary);
+}
+
+.primary:hover {
+  opacity: 0.85;
+}
+
+.secondary {
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+.secondary:hover {
+  background: var(--bg-tertiary);
+}
+
+@media (max-width: 640px) {
+  .page {
+    --cell-w: 100px;
+    --cell-h: 140px;
+    gap: 32px;
+  }
+
+  .machine {
+    gap: 10px;
+  }
+}

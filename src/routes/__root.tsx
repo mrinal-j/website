@@ -8,6 +8,7 @@ import {
 } from '@tanstack/react-router'
 import { SmoothScroll } from '~/components/SmoothScroll'
 import { ScrollBehavior } from '~/components/ScrollBehavior'
+import { NotFound } from '~/components/NotFound'
 
 import globalsCss from '~/styles/globals.css?url'
 
@@ -25,6 +26,7 @@ export const Route = createRootRoute({
     ],
   }),
   component: RootComponent,
+  notFoundComponent: NotFound,
 })
 
 function RootComponent() {
