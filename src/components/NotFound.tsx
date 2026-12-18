@@ -85,6 +85,19 @@ export function NotFound() {
     return () => window.clearTimeout(t)
   }, [spin])
 
+  // On the live site the saved 404 page starts up at /404 (see routes/404.tsx).
+  // Once it has loaded, show the address the visitor actually typed again.
+  useEffect(() => {
+    const w = window as typeof window & { __notFoundUrl?: string }
+    const real = w.__notFoundUrl
+    if (!real) return
+    const t = window.setTimeout(() => {
+      delete w.__notFoundUrl
+      window.history.replaceState(window.history.state, '', real)
+    }, 0)
+    return () => window.clearTimeout(t)
+  }, [])
+
   return (
     <>
       <title>Page not found | Mrinal Jadhav</title>
